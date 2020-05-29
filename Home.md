@@ -1,1 +1,1 @@
-Welcome to the logicapps wiki!
+Welcome to the Azure Logic Apps wiki!
