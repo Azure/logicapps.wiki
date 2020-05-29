@@ -16,5 +16,7 @@ These extensions for Azure Logic Apps bring most of the capabilities from Azure 
 * Additional connectors, specifically, Event Hubs, Service Bus, and SQL, run in-process like built-in native connectors, and provide faster response time, high throughput, and no throttling, unlike the cloud-based connectors.
 * You can invoke an Azure function natively and directly from your workflow, which runs on the Azure Functions runtime.
 
-
+[1. Set up your development environment](https://github.com/Azure/logicapps/wiki/Set-up-your-development-environment)
+[2. Develop, test and deploy](https://github.com/Azure/logicapps/wiki/Develop,-test,-and-deploy-a-workflow-app)
+[3. Deploy to a Docker container](https://github.com/Azure/logicapps/wiki/Deploy-to-a-Docker-container)
 
